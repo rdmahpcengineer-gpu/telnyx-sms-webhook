@@ -1,0 +1,9 @@
+{
+  "name": "telnyx-sms-webhook",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Webhook receiver for inbound Telnyx SMS messages",
+  "engines": {
+    "node": ">=18"
+  }
+}
